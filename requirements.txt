@@ -169,7 +169,7 @@ xxhash==4.1.0
 yarl==1.25.1
 beautifulsoup4==4.12.3
 markdown==3.11.3
-llama-index-vector-stores-deeplake==0.1.6
-llama-index==0.10.64
+llama-index>=0.14.0
+llama-index-vector-stores-deeplake>=0.6.0
 deeplake>=3.9.52,<4.0
 sentence-transformers>=6.0.0

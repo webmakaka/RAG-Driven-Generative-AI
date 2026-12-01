@@ -71,7 +71,7 @@ $ uv pip install -r requirements.txt
 <br/>
 
 ```shell
-$ uv run python -m spacy download en_core_web_sm
+// $ uv run python -m spacy download en_core_web_sm
 $ uv run python -m nltk.downloader stopwords
 ```
 

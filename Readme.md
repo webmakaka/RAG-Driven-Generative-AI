@@ -33,7 +33,7 @@ https://github.com/Denis2054/RAG-Driven-Generative-AI
 
 - :white_check_mark: :book: :hammer_and_wrench: **01.** Почему именно генерация с дополненной выборкой (RAG)
 - :white_check_mark: :book: :hammer_and_wrench: **02.** Хранение эмбеддингов RAG с помощью Deep Lake и OpenAI
-- **03.** Реализация индексированной RAG с помощью LlamaIndex, Deep Lake и OpenAI
+- :white_check_mark: :book: :hammer_and_wrench: **03.** Реализация индексированной RAG с помощью LlamaIndex, Deep Lake и OpenAI
 - **04.** Мультимодальная RAG
 - **05.** Повышение эффективности RAG за счет обратной связи от эксперта
 - **06.** Масштабирование банковских данных клиентов в системе RAG с помощью Pinecone

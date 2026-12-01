@@ -3,7 +3,7 @@
 **Оригинальные исходники:**  
 https://github.com/Denis2054/RAG-Driven-Generative-AI
 
-<img src="./img/cover.webp" alt="RAG и генеративный ИИ. Создаем собственные RAG-пайплайны с помощью LlamaIndex, Deep Lake и Pinecon" height="512px" align="right">
+<img src="./img/cover.webp" alt="RAG и генеративный ИИ. Создаем собственные RAG-пайплайны с помощью LlamaIndex, Deep Lake и Pinecon" height="400px" align="right">
 
 <br/>
 

@@ -79,7 +79,7 @@ $ uv run python -m nltk.downloader stopwords
 
 ### LLM модель для запуска примеров
 
-В моем случае LLM модель от Groq, Embedding модель на OpenRouter. (Бесплатные с ограничениями. Требуется регистрация, токен). 
+В моем случае LLM модель от Groq, Embedding модель на OpenRouter. (Бесплатные с ограничениями. Требуется регистрация, токен).
 Нужен VPN выдающий IP адрес за пределами РФ.
 
 <br/>
@@ -88,6 +88,7 @@ $ uv run python -m nltk.downloader stopwords
 
 | Глава | Colab | Kaggle |
 | :---- | :---- | :----- |
+
 **01. Почему именно генерация с дополненной выборкой (RAG)**
 | <ul><li>RAG_Overview.ipynb</a></li> |[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Denis2054/RAG-Driven-Generative-AI/blob/main/Chapter01/RAG_Overview.ipynb) | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/RAG-Driven-Generative-AI/blob/main/Chapter01/RAG_Overview.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> |
 **Обзор RAG на примере LLM модели grok-beta от компании Илона Маска xAI**

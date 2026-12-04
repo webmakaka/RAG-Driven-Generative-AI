@@ -177,3 +177,9 @@ weasel==1.0.1
 wrapt==2.5.2
 xxhash==4.1.0
 yarl==1.25.1
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+pyparsing==3.3.3

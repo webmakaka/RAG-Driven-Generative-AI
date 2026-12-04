@@ -34,7 +34,7 @@ https://github.com/Denis2054/RAG-Driven-Generative-AI
 - :white_check_mark: :book: :hammer_and_wrench: **01.** Почему именно генерация с дополненной выборкой (RAG)
 - :white_check_mark: :book: :hammer_and_wrench: **02.** Хранение эмбеддингов RAG с помощью Deep Lake и OpenAI
 - :white_check_mark: :book: :hammer_and_wrench: **03.** Реализация индексированной RAG с помощью LlamaIndex, Deep Lake и OpenAI
-- **04.** Мультимодальная RAG
+- :x: :book: :hammer_and_wrench: **04.** Мультимодальная RAG
 - **05.** Повышение эффективности RAG за счет обратной связи от эксперта
 - **06.** Масштабирование банковских данных клиентов в системе RAG с помощью Pinecone
 - **07.** Создание масштабируемой RAG на основе графа знаний с помощью API Википедии и LlamaIndex
@@ -88,6 +88,7 @@ $ uv run python -m nltk.downloader stopwords
 
 | Глава | Colab | Kaggle |
 | :---- | :---- | :----- |
+
 **01. Почему именно генерация с дополненной выборкой (RAG)**
 | <ul><li>RAG_Overview.ipynb</a></li> |[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Denis2054/RAG-Driven-Generative-AI/blob/main/Chapter01/RAG_Overview.ipynb) | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/RAG-Driven-Generative-AI/blob/main/Chapter01/RAG_Overview.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> |
 **Обзор RAG на примере LLM модели grok-beta от компании Илона Маска xAI**

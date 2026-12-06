@@ -62,10 +62,15 @@ $ cd RAG-Driven-Generative-AI/
 <br/>
 
 ```shell
-$ pip install uv --break-system-packages
-$ uv venv --python=python3.12
-$ source .venv/bin/activate
-$ uv pip install -r requirements.txt
+// Эта команда устанавливает uv
+$ curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+<br/>
+
+```shell
+$ uv init --python 3.14
+$ uv add -r requirements.txt
 ```
 
 <br/>

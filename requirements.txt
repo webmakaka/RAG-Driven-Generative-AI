@@ -183,3 +183,6 @@ fonttools==4.69.1
 kiwisolver==1.5.1
 matplotlib==3.11.2
 pyparsing==3.3.3
+ipywidgets==8.1.9
+jupyterlab-widgets==3.0.17
+widgetsnbextension==4.0.1

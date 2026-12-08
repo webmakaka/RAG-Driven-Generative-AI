@@ -35,7 +35,7 @@ https://github.com/Denis2054/RAG-Driven-Generative-AI
 - :white_check_mark: :book: :hammer_and_wrench: **02.** Хранение эмбеддингов RAG с помощью Deep Lake и OpenAI
 - :white_check_mark: :book: :hammer_and_wrench: **03.** Реализация индексированной RAG с помощью LlamaIndex, Deep Lake и OpenAI
 - :x: :book: :hammer_and_wrench: **04.** Мультимодальная RAG
-- **05.** Повышение эффективности RAG за счет обратной связи от эксперта
+- :white_check_mark: :book: :hammer_and_wrench: **05.** Повышение эффективности RAG за счет обратной связи от эксперта
 - **06.** Масштабирование банковских данных клиентов в системе RAG с помощью Pinecone
 - **07.** Создание масштабируемой RAG на основе графа знаний с помощью API Википедии и LlamaIndex
 - **08.** Создание динамических RAG с помощью Chroma и Hugging Face Llama

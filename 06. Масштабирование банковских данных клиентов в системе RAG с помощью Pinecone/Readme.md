@@ -13,3 +13,7 @@
 <br/>
 
 PINECONE -> Create a new index -> "bank-index-50000"
+
+<br/>
+
+<img src="/img/pic06-01.png" alt="Масштабирование банковских данных клиентов в системе RAG с помощью Pinecone">

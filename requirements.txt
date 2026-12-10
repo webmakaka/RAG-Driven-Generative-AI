@@ -187,9 +187,12 @@ ipywidgets==8.1.9
 jupyterlab-widgets==3.0.17
 widgetsnbextension==4.0.1
 seaborn==0.13.2
- h2==4.4.1
- hpack==4.2.0
- hyperframe==6.1.0
- msgspec==0.22.0
- orjson==3.13.0
- pinecone==10.3.0
+h2==4.4.1
+hpack==4.2.0
+hyperframe==6.1.0
+msgspec==0.22.0
+orjson==3.13.0
+pinecone==10.3.0
+jsonpickle==4.1.4
+pyvis==0.3.2
+wikipedia-api==0.6.0

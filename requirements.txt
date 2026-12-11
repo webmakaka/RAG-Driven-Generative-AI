@@ -196,3 +196,4 @@ pinecone==10.3.0
 jsonpickle==4.1.4
 pyvis==0.3.2
 wikipedia-api==0.6.0
+chromadb==0.5.3

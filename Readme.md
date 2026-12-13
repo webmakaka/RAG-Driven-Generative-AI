@@ -42,7 +42,7 @@ https://github.com/Denis2054/RAG-Driven-Generative-AI
 - :white_check_mark: :book: :hammer_and_wrench: **06.** Масштабирование банковских данных клиентов в системе RAG с помощью Pinecone
 - :white_check_mark: :book: :hammer_and_wrench: **07.** Создание масштабируемой RAG на основе графа знаний с помощью API Википедии и LlamaIndex
 - :white_check_mark: :book: :hammer_and_wrench: **08.** Создание динамических RAG с помощью Chroma и Hugging Face Llama
-- **09.** [Fine Tuning] Улучшение моделей ИИ: тонкая настройка данных RAG и обратная связь
+- :x: :book: :hammer_and_wrench: **09.** [Fine Tuning] Улучшение моделей ИИ: тонкая настройка данных RAG и обратная связь
 - **10.** RAG для создания стоковых видео с помощью Pinecone и OpenAI
 
 <br/>

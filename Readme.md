@@ -1,5 +1,8 @@
 # [Книга][Дэнис Ротман] RAG и генеративный ИИ. Создаем собственные RAG-пайплайны с помощью LlamaIndex, Deep Lake и Pinecon [RUS, 2025]
 
+**Original:**  
+[Book][Denis Rothman] RAG-Driven Generative AI: Build custom retrieval augmented generation pipelines with LlamaIndex, Deep Lake, and Pinecone [ENG, 2024]
+
 **Оригинальные исходники:**  
 https://github.com/Denis2054/RAG-Driven-Generative-AI
 
@@ -39,7 +42,7 @@ https://github.com/Denis2054/RAG-Driven-Generative-AI
 - :white_check_mark: :book: :hammer_and_wrench: **06.** Масштабирование банковских данных клиентов в системе RAG с помощью Pinecone
 - :white_check_mark: :book: :hammer_and_wrench: **07.** Создание масштабируемой RAG на основе графа знаний с помощью API Википедии и LlamaIndex
 - :white_check_mark: :book: :hammer_and_wrench: **08.** Создание динамических RAG с помощью Chroma и Hugging Face Llama
-- **09.** Улучшение моделей ИИ: тонкая настройка данных RAG и обратная связь
+- **09.** [Fine Tuning] Улучшение моделей ИИ: тонкая настройка данных RAG и обратная связь
 - **10.** RAG для создания стоковых видео с помощью Pinecone и OpenAI
 
 <br/>
